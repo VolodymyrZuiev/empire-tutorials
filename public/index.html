@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Empire Nationail Inc. Tutorials</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Noto+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <header class="brand">
+        <h1>Empire Nationail Inc. Tutorials</h1>
+      </header>
+
+      <nav id="accordion" class="accordion">
+        <!-- Секции и файлы будут отрендерены из manifest.json в app.js -->
+      </nav>
+
+      <footer class="sidebar-footer">
+        <div class="grad"></div>
+      </footer>
+    </aside>
+
+    <!-- Main viewer area -->
+    <main class="viewer-wrap">
+      <div class="empty-state" id="empty">
+        <h2>Выберите PDF слева</h2>
+        <p>Документ откроется во встроенном просмотрщике.</p>
+      </div>
+      <iframe id="pdfFrame" title="PDF Viewer" class="viewer" src="" allowfullscreen></iframe>
+    </main>
+  </div>
+
+  <!-- App -->
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

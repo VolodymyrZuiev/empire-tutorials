@@ -1,0 +1,12 @@
+{
+  "name": "empire-tutorials",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server ./public -p 5173 -c-1",
+    "manifest": "node ./scripts/gen-manifest.mjs",
+    "build": "npm run manifest",
+    "start": "npm run dev"
+  },
+  "devDependencies": {}
+}
