@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2025-10-28T15:55:30.915Z",
+  "sections": {
+    "Accounting": [],
+    "Dispatchers": [
+      "./docs/Dispatchers/1238727342938572938502985029385023985.pdf",
+      "./docs/Dispatchers/2.pdf",
+      "./docs/Dispatchers/Tutorials%20%26%20present..pdf"
+    ],
+    "HR": [
+      "./docs/HR/Tutorials%20%26%20present..pdf"
+    ],
+    "IT": [
+      "./docs/IT/1238727342938572938502985029385023985%202.pdf",
+      "./docs/IT/1238727342938572938502985029385023985.pdf",
+      "./docs/IT/2%202.pdf",
+      "./docs/IT/2.pdf",
+      "./docs/IT/Tutorials%20%26%20present.%202.pdf",
+      "./docs/IT/Tutorials%20%26%20present..pdf"
+    ],
+    "Semi trucks": [],
+    "Тест": [
+      "./docs/%D0%A2%D0%B5%D1%81%D1%82/%D1%82%D0%B5%D1%81%D1%82.pdf"
+    ]
+  }
+}
