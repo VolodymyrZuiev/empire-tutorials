@@ -6,7 +6,12 @@
     "dev": "npx http-server ./public -p 5173 -c-1",
     "manifest": "node ./scripts/gen-manifest.mjs",
     "build": "npm run manifest",
-    "start": "npm run dev"
+    "start": "npm run dev",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d public"
   },
-  "devDependencies": {}
+  "homepage": "https://VolodymyrZuieV.github.io/empire-tutorials",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
 }
